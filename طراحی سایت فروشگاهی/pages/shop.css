@@ -1,0 +1,97 @@
+@font-face {
+    font-family: "font";
+    src: url("/fonts/font.woff2") format("woff2");
+}
+body{
+font-family: font;
+
+}
+
+header{
+    background-color: rgb(29, 42, 68);
+    border-radius: 7px;
+    padding-bottom: 13px;
+    height: 80px;
+}
+
+h1{
+    font-size: 22px;
+    color: white;
+    text-align: center;
+    padding-top: 10px;   
+}
+
+.link-pages{
+    text-align: center;
+     
+}
+a{
+    color: rgb(129, 179, 255);
+    padding-left: 6px;   
+    text-decoration: none;
+}
+
+.box{
+    
+    
+    border-radius: 30px;
+    margin: 0 auto;
+    width: 85%;
+    margin-top: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+}
+
+h2{
+    text-align: center;
+    margin-top: 150px;
+    color: rgb(119, 119, 175);
+    margin-bottom: 6px;
+    font-size: 20px;
+
+}
+
+.p1{
+    text-align: center;
+    margin-top: 0px;
+}
+
+
+
+
+.p2{
+text-align: center;
+
+}
+
+.arrow{
+    width: 10px;
+    height: 10px;
+}
+
+
+.but{
+    font-family: font;
+    background-color: rgb(30, 30, 77);
+    color: white;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 15px;
+    padding-left: 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: 5%;
+    display: block;
+    
+}
+
+img{
+    margin-right: auto;
+    margin-left: auto;
+    display: block;
+    margin-top: 10px;
+    width: 200px;
+}
